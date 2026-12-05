@@ -1,5 +1,5 @@
 {
-  description = "python environment com pip.";
+  description = "ambiente python com pip e instalação automática de dependências.";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
   inputs.flake-utils.url = "github:numtide/flake-utils";
